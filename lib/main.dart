@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:proyek_flutter_pertama/layout_widget.dart';
-
+import 'package:proyek_flutter_pertama/tgsmandiri.dart';
 void main() {
   runApp(const MainApp());
 }
@@ -13,7 +12,7 @@ class MainApp extends StatelessWidget {
     return const MaterialApp(
       title: "aplikasi flutter",
       debugShowCheckedModeBanner: false,
-      home: LayoutWidget(),
+      home: Tugas3Page()
     );
   }
 }

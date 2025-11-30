@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:proyek_flutter_pertama/tgsmandiri.dart';
+import 'package:proyek_flutter_pertama/formValidation.dart';
 void main() {
   runApp(const MainApp());
 }
@@ -10,9 +10,9 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const MaterialApp(
-      title: "aplikasi flutter",
-      debugShowCheckedModeBanner: false,
-      home: Tugas3Page()
+        title: "aplikasi flutter",
+        debugShowCheckedModeBanner: false,
+        home: Formvalidation()
     );
   }
 }

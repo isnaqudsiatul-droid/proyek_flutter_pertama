@@ -19,6 +19,4 @@ flutter:
   uses-material-design: true
 
   assets:
-    - images/krtn1.jpeg
-    - images/krtn2.jpeg
-    - images/krtn3.jpeg
+    - images/marsha.jpeg
